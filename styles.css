@@ -1,0 +1,220 @@
+
+:root{--ring: 0 0% 0%;}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 8px 24px rgba(2,6,23,.04)}
+.card-title{font-weight:700;font-size:1.125rem;margin-bottom:.25rem}
+.card-body{color:#475569}
+.price-card{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:24px;box-shadow:0 10px 30px rgba(2,6,23,.05);position:relative}
+.price-card.featured{border-color:#22c55e;box-shadow:0 16px 40px rgba(34,197,94,.15)}
+.price-badge{position:absolute;top:-12px;left:16px;background:#dcfce7;color:#166534;font-weight:700;font-size:.75rem;padding:4px 10px;border-radius:9999px}
+.price-title{font-weight:800;font-size:1.25rem}
+.price-sub{color:#475569;margin-top:.25rem}
+.price-value{font-weight:800;font-size:1.75rem;margin:.75rem 0}
+.price-list{margin:.5rem 0 1rem;display:grid;gap:.35rem;color:#334155;font-size:.95rem}
+.price-cta{display:inline-block;background:#16a34a;color:#fff;padding:10px 16px;border-radius:12px;font-weight:700}
+.price-cta:hover{background:#15803d}
+.faq-item{padding:16px 20px}
+.faq-item>summary{cursor:pointer;font-weight:600;list-style:none}
+.faq-item>summary::-webkit-details-marker{display:none}
+.faq-item[open]{background:#f8fafc}
+.input{width:100%;border:1px solid #e5e7eb;padding:10px 12px;border-radius:12px;transition:all 0.2s ease}
+.input:focus{outline:none;box-shadow:0 0 0 3px rgba(34,197,94,.25);border-color:#86efac}
+.input.error{border-color:#dc2626;box-shadow:0 0 0 3px rgba(220,38,102,.25)}
+.input.error:focus{box-shadow:0 0 0 3px rgba(220,38,102,.25)}
+.input-label{display:block;margin-bottom:.35rem;font-weight:600;color:#334155;font-size:.9rem}
+.proj-card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(2,6,23,.05);cursor:pointer;transition:all 0.3s ease;position:relative}
+.proj-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(2,6,23,.1);border-color:#22c55e}
+.proj-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#22c55e,#16a34a);transform:scaleX(0);transition:transform 0.3s ease}
+.proj-card:hover::before{transform:scaleX(1)}
+.proj-img{width:100%;height:180px;object-fit:cover;transition:transform 0.3s ease}
+.proj-card:hover .proj-img{transform:scale(1.05)}
+
+/* Project Slider */
+.projects-slider-container {
+  position: relative;
+  padding: 0 20px;
+}
+
+.projects-slider {
+  scroll-behavior: smooth;
+}
+
+/* Review Cards */
+.review-card {
+  transition: all 0.3s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.review-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(2,6,23,.1);
+  border-color: #22c55e;
+}
+
+.review-card img {
+  transition: transform 0.3s ease;
+}
+
+.review-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Enhanced form styling */
+#briefForm button.error-state {
+  background-color: #dc2626 !important;
+  color: white !important;
+}
+
+#briefForm button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Animation for form elements */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.success-message {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.error-message {
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Enhanced input focus states */
+.input:focus {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(34,197,94,.15), 0 0 0 3px rgba(34,197,94,.25);
+}
+
+/* Button hover effects */
+#briefForm button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+/* Modal animations */
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes modalSlideIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#projectModal {
+  animation: modalFadeIn 0.3s ease-out;
+}
+
+#projectModal > div {
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+/* Project modal content styling */
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.project-gallery img {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  transition: transform 0.2s ease;
+}
+
+.project-gallery img:hover {
+  transform: scale(1.05);
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.tech-tag {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.feature-list li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.feature-list li:last-child {
+  border-bottom: none;
+}
+
+/* Slider Navigation Buttons */
+#prevBtn, #nextBtn {
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+#prevBtn:hover, #nextBtn:hover {
+  background: #22c55e !important;
+  border-color: #22c55e !important;
+  color: white !important;
+  transform: scale(1.1);
+}
+
+/* Footer Enhancements */
+footer {
+  position: relative;
+  overflow: hidden;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="75" cy="75" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="50" cy="10" r="0.5" fill="rgba(255,255,255,0.1)"/><circle cx="10" cy="60" r="0.5" fill="rgba(255,255,255,0.1)"/><circle cx="90" cy="40" r="0.5" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .projects-slider-container {
+    padding: 0 10px;
+  }
+  
+  #prevBtn, #nextBtn {
+    opacity: 1 !important;
+    transform: scale(0.8);
+  }
+  
+  .review-card {
+    margin: 0 10px;
+  }
+}
